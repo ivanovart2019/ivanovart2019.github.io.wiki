@@ -1,1 +1,1 @@
-[Урок_07] (https://ivanov2019.github.io)
+[Privet](https://github.com/ivanovart2019/Privet_repos.github.io/Lesons_07)

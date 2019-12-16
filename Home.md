@@ -1,1 +1,1 @@
-[Privet](https://github.com/ivanov2019/Privet_repos.github.io/Lesons_07)
+[Privet](https://github.com/ivanovart2019/Privet_repos.github.io/Lesons_07) "Privet_repos"
